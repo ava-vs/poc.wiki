@@ -15,6 +15,8 @@ URLs of backend canister via Candid interface:
 
 ## What happens when creating aVa dNFT:
 
+![diagramm](https://raw.githubusercontent.com/ava-vs/poc/c6c4a71a1718bb853febe97b1d67180c14c92cb3/aVa_VS_create_dNFT.png)
+
 `@startuml`
 `actor User`
 `entity ReputationSystem`
