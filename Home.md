@@ -1,6 +1,6 @@
 # Welcome to the aVa wiki!
 
-## Our canisters.
+## Our canisters
 URLs of backend canister via Candid interface:
 
     nft_container: https://a4gq6-oaaaa-aaaab-qaa4q-cai.raw.icp0.io/?id=6mt24-jaaaa-aaaal-qcaia-cai
