@@ -10,7 +10,7 @@ URLs of backend canister via Candid interface:
     ver: https://a4gq6-oaaaa-aaaab-qaa4q-cai.raw.icp0.io/?id=4rouu-2iaaa-aaaal-qcahq-cai
 
 
- **rep **- Reputation System, **ver **- Verification System
+ **rep **- Reputation canister, **ver **- Verification canister
 
 
 ## What happens when creating aVa dNFT:
